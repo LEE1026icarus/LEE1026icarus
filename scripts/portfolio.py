@@ -5,6 +5,8 @@ import re
 from urllib.request import urlopen
 from xml.etree import ElementTree
 
+from records import update_records
+
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://www.leesunhyoung.com/"
 FIELDS = {"논문": "publications", "수상": "awards", "프로젝트": "projects", "특허": "patents"}
@@ -91,14 +93,15 @@ def update_readme(source, counts):
     return result
 
 
-def sync(root, counts):
+def sync(root, counts, papers_page, profile_page):
     # Render and validate every output before changing any file.
     outputs = {}
     for name in ("research.svg", "research-mobile.svg"):
         path = root / "assets" / name
         outputs[path] = update_card(path.read_text(encoding="utf-8"), counts)
     readme = root / "README.md"
-    outputs[readme] = update_readme(readme.read_text(encoding="utf-8"), counts)
+    source = update_readme(readme.read_text(encoding="utf-8"), counts)
+    outputs[readme] = update_records(source, counts, papers_page, profile_page)
     for path, content in outputs.items():
         if path.read_text(encoding="utf-8") != content:
             path.write_text(content, encoding="utf-8")
@@ -114,4 +117,5 @@ def fetch(path):
 if __name__ == "__main__":
     counts = read_counts(fetch(""), fetch("posts/"))
     print("Portfolio totals", counts)
-    sync(ROOT, counts)
+    sync(ROOT, counts, fetch("publications/"), fetch("portfolio/"))
+    print("Verified publication and award lists against both totals.")

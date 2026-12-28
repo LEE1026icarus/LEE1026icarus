@@ -15,10 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.leesunhyoung.com/"><b>Portfolio</b></a> ·
-  <a href="https://www.leesunhyoung.com/publications/"><b>Publications</b></a> ·
-  <a href="https://www.leesunhyoung.com/posts/"><b>Writing</b></a> ·
-  <a href="https://www.leesunhyoung.com/portfolio/#contact"><b>Contact</b></a>
+  <a href="https://www.leesunhyoung.com/"><b>About me</b></a> ·
+  <a href="https://www.leesunhyoung.com/portfolio/"><b>Portfolio</b></a> ·
+  <a href="https://www.leesunhyoung.com/publications/"><b>Publications</b></a>
 </p>
 
 <p align="center">
@@ -84,46 +83,68 @@ I also study [railway disruptions](https://www.leesunhyoung.com/publications/) a
 </a>
 </p>
 
-- **[Designing educational chatbots in resource-constrained environments: A design science approach](https://doi.org/10.1016/j.technovation.2026.103567)** · *Technovation*, 154, 2026<br>
-  We studied how well EduHRDBot answered questions, how efficiently it ran and how students used it.
-- **Human–AI collaboration in the news** · *Journal of Information Technology Services*, 25(4), 2026<br>
-  We analyzed 2,373 Korean news articles to see how the tone of coverage around vibe coding changed over time.
-- **Quantum computing in business** · *Knowledge Management Research*, 27(3), 2026<br>
-  We combined topic modeling and keyword networks to identify what helps businesses adopt quantum computing.
-- **[Does water take the shortest path?](https://www.leesunhyoung.com/posts/water-maze/)** · *Interactive essay*, 2026<br>
-  I compared the path of dye through a 3D maze with the shortest route found by breadth-first search.
+<!-- portfolio:records:start -->
 
-[All publications ↗](https://www.leesunhyoung.com/publications/) · [Projects ↗](https://www.leesunhyoung.com/projects/) · [More writing ↗](https://www.leesunhyoung.com/posts/)
+### Publications (8)
+
+<ul>
+  <li><strong><a href="https://doi.org/10.1016/j.technovation.2026.103567">Designing educational chatbots in resource-constrained environments: A design science approach</a></strong><br><sub>Technovation · 154, 2026</sub></li>
+  <li><strong>철도 운행장애 유형화 및 운행 영향 분석: 군집대응분석과 연관규칙분석을 활용하여</strong><br><sub>한국빅데이터학회지 · 11(2) · 213–233, 2026</sub></li>
+  <li><strong>ITIL 기반 IT 서비스 운영에서의 지원 티켓 우선순위 의사결정에 관한 연구: AHP 분석을 중심으로</strong><br><sub>한국IT서비스학회지 · 25(5) · 105–130, 2026</sub></li>
+</ul>
 
 <details>
-<summary><b>Awards &amp; honors · 2023–2026</b></summary>
+<summary><b>More publications (5)</b></summary>
+
+<ul>
+  <li><strong>양자컴퓨팅의 비즈니스 주요 성공 요인에 대한 탐색적 연구: BERTopic과 멀티에이전트 기반 분석</strong><br><sub>지식경영연구 · 27(3) · 73–106, 2026</sub></li>
+  <li><strong>Joint Sentiment 토픽모델링 기반 인간-AI 협업 담론의 사회적 표상 분석: 바이브 코딩을 중심으로</strong><br><sub>한국IT서비스학회지 · 25(4) · 109–134, 2026</sub></li>
+  <li><strong><a href="https://doi.org/10.14329/isr.2025.27.4.345">청소년 게임 이용 행동 발달 궤적의 시계열 클러스터링 유형화와 자기결정이론 기반 심리 요인 분석</a></strong><br><sub>경영정보학연구 · 27(4) · 345–370, 2025</sub></li>
+  <li><strong>프롬프트 엔지니어링과 파인튜닝을 활용한 대규모 언어 모델 기반 한국어 혐오 표현 다중 레이블 분류 연구</strong><br><sub>지능정보연구 · 31(3) · 227–248, 2025</sub></li>
+  <li><strong><a href="https://doi.org/10.9716/KITS.2025.24.2.067">열람실 로그데이터를 활용한 좌석 유형 분류 및 물리적 요인에 관한 연구: K대학교를 중심으로</a></strong><br><sub>한국IT서비스학회지 · 24(2) · 67–85, 2025</sub></li>
+</ul>
+
+</details>
+
+<details>
+<summary><b>Awards &amp; honors (11)</b></summary>
 
 **2026**
 
-- Younglimwon Soft Lab Outstanding Paper Award · Korea Society of IT Services
+<ul>
+  <li><strong>영림원소프트랩 우수 논문상</strong><br><sub>한국IT서비스학회 · 2026.11.25</sub></li>
+</ul>
 
 **2025**
 
-- Student Idea Competition · Fall Conference of the Knowledge Management Society of Korea
-- Excellence Award · Game User Panel Data Competition
-- Chungbuk Innovation City Public Data Analysis and Application Contest
+<ul>
+  <li><strong>2025 한국지식경영학회 추계학술대회 대학(원)생 아이디어 공모전</strong></li>
+  <li><strong>2025 게임이용자 패널 데이터 경진대회 우수상 수상</strong></li>
+  <li><strong>2025년 충북혁신도시 공공데이터 분석·활용 아이디어 공모전 수상</strong></li>
+</ul>
 
 **2024**
 
-- Excellence Award · 4th Regional Industry and Social Innovation Project Competition
-- Chair’s Award · CO-DATA Council
+<ul>
+  <li><strong>제 4회 지역 산업,사회 혁신 프로젝트 공모전 우수상 수상</strong></li>
+  <li><strong>co-data 협의회장상 수상</strong></li>
+</ul>
 
 **2023**
 
-- Excellence Award · 3rd Regional Industry and Social Innovation Project Competition
-- Encouragement Award · 2nd Big Data Talk Concert
-- Encouragement Award · Student Generative AI Idea Competition
-- Silver Award · Interactive GPT Competition
-- Encouragement Award · Industry Technical Problem-Solving Project
-
-[Original award listings ↗](https://www.leesunhyoung.com/portfolio/)
+<ul>
+  <li><strong>제 3회 지역 산업,사회 혁신 프로젝트 공모전 우수상 수상</strong></li>
+  <li><strong>제 2회 빅데이터 토크콘서트 장려상</strong></li>
+  <li><strong>생성형AI활용 아이디어 공모전 장려상 - 추계학술대회 대학생 생성형 AI 활용 아이디어 공모전</strong></li>
+  <li><strong>Interactive GPT 대화형 GPT 경진대회 은상 수상</strong></li>
+  <li><strong>기업애로기술 프로젝트 - 장려상 수상</strong></li>
+</ul>
 
 </details>
+
+<!-- portfolio:records:end -->
+
+[Publications ↗](https://www.leesunhyoung.com/publications/) · [Awards ↗](https://www.leesunhyoung.com/portfolio/) · [Projects ↗](https://www.leesunhyoung.com/projects/)
 
 ## GitHub activity
 
