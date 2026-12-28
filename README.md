@@ -36,6 +36,24 @@ Can a small language model answer students’ questions on a limited computing b
 
 I also study [railway disruptions](https://www.leesunhyoung.com/publications/) and manage a [rail network optimization project](https://www.leesunhyoung.com/projects/project-2026-9c88f1377e/).
 
+<details>
+<summary><b>Education &amp; experience</b></summary>
+
+- **Dongguk University** · Integrated M.S.–Ph.D. program in Business Analytics
+- **Yoonity Lab** · Lab lead since April 2024
+- **NIA AI Data Project** · Former project manager
+
+[Full profile ↗](https://www.leesunhyoung.com/portfolio/)
+
+</details>
+
+## Areas of Expertise
+
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/expertise-mobile.svg">
+  <img src="assets/expertise.svg" width="100%" alt="AI systems for education, railway operations analytics, digital behavior, and natural language processing. I study classroom chatbots, train delays, gaming habits and Korean-language news.">
+</picture>
+
 ## Featured projects
 
 <table>
@@ -53,7 +71,16 @@ I also study [railway disruptions](https://www.leesunhyoung.com/publications/) a
 </tr>
 </table>
 
-## Selected research
+## Research & Writing
+
+<p align="center">
+<a href="https://www.leesunhyoung.com/portfolio/">
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/research-mobile.svg">
+    <img src="assets/research.svg" width="100%" alt="8 publications, 11 honors and awards, 16 projects, 1 patent filing and 16 posts">
+  </picture>
+</a>
+</p>
 
 - **[Designing educational chatbots in resource-constrained environments: A design science approach](https://doi.org/10.1016/j.technovation.2026.103567)** · *Technovation*, 154, 2026<br>
   We studied how well EduHRDBot answered questions, how efficiently it ran and how students used it.
@@ -61,36 +88,38 @@ I also study [railway disruptions](https://www.leesunhyoung.com/publications/) a
   We analyzed 2,373 Korean news articles to see how the tone of coverage around vibe coding changed over time.
 - **Quantum computing in business** · *Knowledge Management Research*, 27(3), 2026<br>
   We combined topic modeling and keyword networks to identify what helps businesses adopt quantum computing.
+- **[Does water take the shortest path?](https://www.leesunhyoung.com/posts/water-maze/)** · *Interactive essay*, 2026<br>
+  I compared the path of dye through a 3D maze with the shortest route found by breadth-first search.
 
-[Publications and research notes ↗](https://www.leesunhyoung.com/publications/)
-
-<details>
-<summary><b>Education, experience &amp; selected awards</b></summary>
-
-- **Dongguk University** · Integrated M.S.–Ph.D. program in Business Analytics
-- **Yoonity Lab** · Lab lead since April 2024
-- **NIA AI Data Project** · Former project manager
-- **2026** · Younglimwon Soft Lab Outstanding Paper Award · Korea Society of IT Services
-- **2025** · Excellence Award · Game User Panel Data Competition
-
-[Full profile ↗](https://www.leesunhyoung.com/portfolio/)
-
-</details>
-
-## Technical toolkit
-
-![Tools for data analysis, AI, web development and collaboration](assets/technical-toolkit.svg)
+[All publications ↗](https://www.leesunhyoung.com/publications/) · [Projects ↗](https://www.leesunhyoung.com/projects/) · [More writing ↗](https://www.leesunhyoung.com/posts/)
 
 <details>
-<summary><b>Tools and methods in text</b></summary>
+<summary><b>All awards &amp; honors (11)</b></summary>
 
-- **Languages and environment** · Python, TypeScript, JavaScript, macOS, VS Code, Jupyter
-- **Data science and statistics** · NumPy, pandas, scikit-learn, statsmodels, Anaconda
-- **AI and retrieval** · LangChain, OpenAI, Ollama, Hugging Face, ChromaDB, FAISS
-- **Web applications** · Astro, Next.js, React, Tailwind CSS, Streamlit, FastAPI
-- **Infrastructure and testing** · Supabase, PostgreSQL, Vercel, GitHub Actions, Playwright, Nginx
-- **Collaboration** · Git, GitHub, Notion, Figma, Slack, Google Workspace
-- **Optimization and quantum computing** · CP-SAT, MIS, QUBO, Pasqal QPU
+**2026**
+
+- Younglimwon Soft Lab Outstanding Paper Award · Korea Society of IT Services
+
+**2025**
+
+- Student Idea Competition · Fall Conference of the Knowledge Management Society of Korea
+- Excellence Award · Game User Panel Data Competition
+- Chungbuk Innovation City Public Data Analysis and Application Contest
+
+**2024**
+
+- Excellence Award · 4th Regional Industry and Social Innovation Project Competition
+- Chair’s Award · CO-DATA Council
+
+**2023**
+
+- Excellence Award · 3rd Regional Industry and Social Innovation Project Competition
+- Encouragement Award · 2nd Big Data Talk Concert
+- Encouragement Award · Student Generative AI Idea Competition
+- Silver Award · Interactive GPT Competition
+- Encouragement Award · Industry Technical Problem-Solving Project
+
+[Original award listings ↗](https://www.leesunhyoung.com/portfolio/)
 
 </details>
 
