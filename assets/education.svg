@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 134" width="420" height="134" role="img" aria-labelledby="title">
+<title id="title">EduHRDBot · Classroom AI</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#123770"/><stop offset="1" stop-color="#10717e"/></linearGradient>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" stroke="white" opacity=".13" fill="none"/></pattern>
+</defs>
+<rect width="420" height="134" rx="11" fill="url(#bg)"/>
+<rect width="420" height="134" rx="11" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="white">
+  <text x="22" y="58" font-weight="700" font-size="31">EduHRDBot</text>
+  <text x="23" y="88" font-size="18" fill="#d8e8ff">Classroom AI</text>
+</g>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3">
+  <path d="M249 68Q280 58 308 75Q335 58 367 68V114Q335 104 308 121Q280 104 249 114Z" fill="#143e65" stroke="#8de9da"/>
+  <path d="M308 75V121M260 82Q279 78 297 89M260 95Q279 91 297 102M356 82Q337 78 319 89M356 95Q337 91 319 102" stroke="#a0e6df"/>
+  <path d="M245 14H320Q334 14 334 27V44Q334 56 320 56H290L275 70V56H245Q232 56 232 44V27Q232 14 245 14Z" fill="#deecff"/>
+  <g fill="#154385"><circle cx="263" cy="35" r="4"/><circle cx="283" cy="35" r="4"/><circle cx="303" cy="35" r="4"/></g>
+  <path d="M369 13Q371 32 389 34Q371 36 369 55Q367 36 349 34Q367 32 369 13Z" fill="#72f6de"/>
+</g></svg>

@@ -21,6 +21,13 @@
   <a href="https://www.leesunhyoung.com/portfolio/#contact"><b>Contact</b></a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/snake.svg#still">
+    <img src="assets/snake.svg" width="100%" alt="A snake follows my GitHub contribution calendar">
+  </picture>
+</p>
+
 ## About me
 
 I'm **Sun-Hyoung Lee**, a Business Analytics researcher at **Dongguk University** and the lead of **Yoonity Lab**.
@@ -34,31 +41,17 @@ I also study [railway disruptions](https://www.leesunhyoung.com/publications/) a
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/LEE1026icarus/research-second-brain"><img src="assets/wiki.svg" width="100%" alt="Research wiki"><br><strong>Research Second Brain</strong></a>
-<p>A research wiki that links claims to sources and flags conflicting findings.</p>
-<code>Python</code> <code>Markdown</code>
+<a href="https://github.com/koreatechbigdatalab/Classification-of-Railway-Operational-Disruptions-and-Damage-Characteristics-Using-CCA-and-ARM"><img src="assets/railway.svg" width="100%" alt="Railway disruption analysis"><br><strong>Railway Disruptions</strong></a>
+<p>We classified 739 railway disruptions in South Korea and compared train delays and financial losses across groups.</p>
+<code>CCA</code> <code>ARM</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/LEE1026icarus/English_essay_review"><img src="assets/feedback.svg" width="100%" alt="Essay feedback"><br><strong>Essay Feedback</strong></a>
-<p>Get feedback on a full essay or discuss one paragraph at a time in chat.</p>
-<code>Streamlit</code> <code>Supabase</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.leesunhyoung.com/posts/water-maze/"><img src="assets/maze.svg" width="100%" alt="Maze with a highlighted path"><br><strong>Water Maze</strong></a>
-<p>Compare how water flows through a 3D maze with the shortest path through it.</p>
-<code>Simulation</code> <code>BFS</code>
-</td>
-<td width="50%" valign="top">
-<a href="https://www.leesunhyoung.com/posts/football-pressure-post/"><img src="assets/football.svg" width="100%" alt="Event density over a football pitch"><br><strong>Football in 3D</strong></a>
-<p>Watch a pitch rise and fall as passes, carries and shots shift across the field.</p>
-<code>StatsBomb</code> <code>3D</code>
+<a href="https://github.com/koreatechbigdatalab/Educational-innovation-in-resource-constrained-environments-through-a-design-science-approach"><img src="assets/education.svg" width="100%" alt="EduHRDBot classroom AI"><br><strong>Classroom Chatbots</strong></a>
+<p>We share the training examples, prompts and masked chat logs from our classroom study of EduHRDBot.</p>
+<code>sLLM</code> <code>DSR</code>
 </td>
 </tr>
 </table>
-
-[All projects ↗](https://www.leesunhyoung.com/projects/) · [More visual experiments ↗](https://www.leesunhyoung.com/posts/)
 
 ## Selected research
 
@@ -100,6 +93,10 @@ I also study [railway disruptions](https://www.leesunhyoung.com/publications/) a
 - **Optimization and quantum computing** · CP-SAT, MIS, QUBO, Pasqal QPU
 
 </details>
+
+## GitHub activity
+
+<img src="assets/activity.svg" width="100%" alt="Contributions, active days and longest streak over the period shown in my GitHub contribution calendar">
 
 ---
 

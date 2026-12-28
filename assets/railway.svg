@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 134" width="420" height="134" role="img" aria-labelledby="title">
+<title id="title">Railway · Disruption analysis</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#282461"/><stop offset="1" stop-color="#324eb3"/></linearGradient>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" stroke="white" opacity=".13" fill="none"/></pattern>
+</defs>
+<rect width="420" height="134" rx="11" fill="url(#bg)"/>
+<rect width="420" height="134" rx="11" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="white">
+  <text x="22" y="58" font-weight="700" font-size="31">Railway</text>
+  <text x="23" y="88" font-size="18" fill="#d8e8ff">Disruption analysis</text>
+</g>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3">
+  <path d="M210 134L301 68M405 134L315 68" stroke="#9bbcf9"/>
+  <path d="M268 114H348M244 127H373" stroke="#9bbcf9" stroke-width="5"/>
+  <path d="M265 37Q265 18 283 18H332Q350 18 350 37V89Q350 102 336 102H279Q265 102 265 89Z" stroke="#e2ecff" fill="#243489"/>
+  <path d="M282 38H333Q340 38 340 45V67H275V45Q275 38 282 38Z" fill="#a1ddff"/>
+  <path d="M308 38V68" stroke="#243489"/><path d="M298 28H318" stroke="#fff"/>
+  <g fill="#ffdc88"><circle cx="281" cy="84" r="5"/><circle cx="334" cy="84" r="5"/></g>
+  <path d="M379 94V52M221 70V43" stroke="#9bbcf9"/><circle cx="379" cy="46" r="7" fill="#5aefd2"/><circle cx="221" cy="40" r="5" fill="#ffb7b2"/>
+</g></svg>
