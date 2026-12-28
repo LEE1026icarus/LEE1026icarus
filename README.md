@@ -1,96 +1,27 @@
+<!-- Icarus Flight Deck | GitHub profile -->
+[![Icarus Flight Deck — Sun Hyoung Lee, Researcher & Engineer](assets/flight-deck.svg)](https://www.leesunhyoung.com/)
 
-<!-- ICARUS FLIGHT DECK -->
+Hi, I'm Sun Hyoung Lee. I explore real-world problems through data, AI, and computational modeling, connecting research with engineering.
 
-```text
-┌─────────────────────────────────────────────┐
-│ ICARUS / FLIGHT DECK                        │
-├─────────────────────────────────────────────┤
-│ CALLSIGN   ICARUS                           │
-│ ROLE       RESEARCHER & ENGINEER            │
-│ BASE       DONGGUK UNIVERSITY               │
-│ STATUS     IN FLIGHT                        │
-└─────────────────────────────────────────────┘
-```
+[**Portfolio & Research ↗**](https://www.leesunhyoung.com/)
 
-# Sun Hyoung Lee
+![Technical toolkit: languages, data science, AI, web development, infrastructure and collaboration](assets/technical-toolkit.svg)
 
-Hi, I'm Sun Hyoung Lee.
+<details>
+<summary>Technical toolkit — text version</summary>
 
-I'm a researcher and engineer exploring real-world
-problems through data, AI, and computational modeling.
+| Area | Tools |
+| :--- | :--- |
+| Languages & Environment | Python, TypeScript, JavaScript, macOS, VS Code, Jupyter |
+| Data Science & Statistics | NumPy, Pandas, scikit-learn, statsmodels, Anaconda |
+| Ai & Llm Engineering | LangChain, OpenAI, Ollama, Hugging Face, ChromaDB, FAISS |
+| Web & Applications | Astro, Next.js, React, Tailwind CSS, Streamlit, FastAPI |
+| Infrastructure & Testing | Supabase, PostgreSQL, Vercel, GitHub Actions, Playwright, Nginx |
+| Collaboration | Git, GitHub, Notion, Figma, Slack, Google Workspace |
+| Optimization & quantum | CP-SAT, MIS, QUBO, Pasqal QPU |
 
-**Research Interests**
+</details>
 
-Data Analytics · AI Modeling · AI Transformation
+![Experience and status: M.S.–Ph.D. integrated program in MIS, Dongguk University; Lab Lead, Yoonity Lab; previously NIA AI Data Project Manager](assets/flight-record.svg)
 
-[![Website](https://img.shields.io/badge/Personal_Website-24272D?style=flat-square&logo=googlechrome&logoColor=F18B45)](https://www.leesunhyoung.com/)
-
----
-
-### 01 / Languages & Environment
-
-![Skills](https://skillicons.dev/icons?i=py,ts,js,html,css,apple,vscode,anaconda&theme=dark)
-
-![Jupyter](https://img.shields.io/badge/Jupyter-24272D?style=flat-square&logo=jupyter&logoColor=F37626)
-
-### 02 / Data Science & Statistics
-
-![Skills](https://skillicons.dev/icons?i=sklearn&theme=dark)
-
-![Pandas](https://img.shields.io/badge/Pandas-24272D?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-24272D?style=flat-square&logo=numpy&logoColor=4DABCF)
-![statsmodels](https://img.shields.io/badge/statsmodels-24272D?style=flat-square)
-
-### 03 / AI & LLM Engineering
-
-![LangChain](https://img.shields.io/badge/LangChain-24272D?style=flat-square&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-24272D?style=flat-square&logo=openai&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-24272D?style=flat-square&logo=ollama&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-24272D?style=flat-square&logo=huggingface&logoColor=FFD21E)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-24272D?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-24272D?style=flat-square)
-
-### 04 / Optimization & Quantum Computing
-
-![CP-SAT](https://img.shields.io/badge/CP--SAT-24272D?style=flat-square&logo=google&logoColor=4285F4)
-![QUBO](https://img.shields.io/badge/QUBO-24272D?style=flat-square)
-![Pasqal](https://img.shields.io/badge/Pasqal-24272D?style=flat-square&logoColor=white)
-
-### 05 / Web & Application Development
-
-![Skills](https://skillicons.dev/icons?i=astro,nextjs,react,tailwind,nodejs,fastapi&theme=dark)
-
-![Streamlit](https://img.shields.io/badge/Streamlit-24272D?style=flat-square&logo=streamlit&logoColor=FF4B4B)
-
-### 06 / Infrastructure & Deployment
-
-![Skills](https://skillicons.dev/icons?i=supabase,postgres,vercel,githubactions,nginx&theme=dark)
-
-![Playwright](https://img.shields.io/badge/Playwright-24272D?style=flat-square)
-
-### 07 / Collaboration & Productivity
-
-![Skills](https://skillicons.dev/icons?i=git,github,notion,figma&theme=dark)
-
-![Slack](https://img.shields.io/badge/Slack-24272D?style=flat-square&logo=slack&logoColor=white)
-![Google Workspace](https://img.shields.io/badge/Google_Workspace-24272D?style=flat-square&logo=google&logoColor=4285F4)
-
----
-
-### Experience & Status
-
-**Current**
-
-- M.S.–Ph.D. Integrated Program in Management
-  Information Systems, Dongguk University
-- Lab Lead, Yoonity Lab
-
-**Previous**
-
-- Project Manager, NIA AI Data Project
-
----
-
-<p align="center">
-  <i>Icarus fell, but he flew.</i>
-</p>
+<p align="center"><i>Icarus fell, but he flew.</i></p>
