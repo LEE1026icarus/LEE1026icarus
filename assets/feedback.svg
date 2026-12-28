@@ -1,0 +1,15 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="400" height="108" viewBox="0 0 400 108" role="img" aria-labelledby="title">
+<title id="title">02 / WRITING</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#101e2b"/><stop offset=".96" stop-color="#85d9e4" stop-opacity=".16"/></linearGradient>
+  <pattern id="mesh" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H16" stroke="#fff" opacity=".10" fill="none"/></pattern>
+</defs>
+<rect width="400" height="108" rx="9" fill="#0f1d2a"/>
+<rect width="400" height="108" rx="9" fill="url(#bg)"/>
+<rect width="400" height="108" rx="9" fill="url(#mesh)"/>
+<text x="20" y="60" fill="#85d9e4" font-family="Menlo,Consolas,monospace" font-weight="700" letter-spacing="1" font-size="18">02 / WRITING</text>
+<g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="#85d9e4"><rect x="229" y="17" width="94" height="75" rx="6" fill="#1a3040"/>
+<path d="M241 32h31M241 47h60M241 59h53M241 71h38"/><path d="M262 47h32" stroke="#ffac70" stroke-width="5"/>
+<path d="M302 39h59q7 0 7 7v24q0 7 -7 7h-30l-16 12V77h-13q-7 0 -7 -7V46q0 -7 7 -7Z" fill="#85d9e4"/>
+<path d="M320 57l8 8 15 -16" stroke="#18384d" stroke-width="4"/></g>
+</svg>

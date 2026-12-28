@@ -1,0 +1,12 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="400" height="108" viewBox="0 0 400 108" role="img" aria-labelledby="title">
+<title id="title">01 / WIKI</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#101e2b"/><stop offset=".96" stop-color="#ffac70" stop-opacity=".16"/></linearGradient>
+  <pattern id="mesh" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H16" stroke="#fff" opacity=".10" fill="none"/></pattern>
+</defs>
+<rect width="400" height="108" rx="9" fill="#0f1d2a"/>
+<rect width="400" height="108" rx="9" fill="url(#bg)"/>
+<rect width="400" height="108" rx="9" fill="url(#mesh)"/>
+<text x="20" y="60" fill="#ffac70" font-family="Menlo,Consolas,monospace" font-weight="700" letter-spacing="1" font-size="18">01 / WIKI</text>
+<g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="#ffac70"><path d="M216 66 254 25 293 55 345 22 367 74 322 86 293 55 273 90 216 66 293 55 M273 90 254 25 229 15 M345 22 369 38 367 74 293 55 M254 25 345 22 322 86" opacity=".55"/><circle cx="216" cy="66" r="4" fill="#1a3037"/><circle cx="254" cy="25" r="6" fill="#1a3037"/><circle cx="293" cy="55" r="4" fill="#1a3037"/><circle cx="345" cy="22" r="6" fill="#1a3037"/><circle cx="367" cy="74" r="4" fill="#1a3037"/><circle cx="273" cy="90" r="6" fill="#1a3037"/><circle cx="322" cy="86" r="4" fill="#1a3037"/><circle cx="369" cy="38" r="6" fill="#1a3037"/><circle cx="229" cy="15" r="4" fill="#1a3037"/><circle cx="293" cy="55" r="17" fill="#ffaf73" stroke="none"/><path d="M284 50q4 -2 9 1 4 -3 9 -1v11q-4 -2 -9 1 -4 -3 -9 -1zM293 51v11" stroke="#192838"/></g>
+</svg>
