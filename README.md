@@ -49,10 +49,12 @@ I also study [railway disruptions](https://www.leesunhyoung.com/publications/) a
 
 ## Areas of Expertise
 
-<picture>
-  <source media="(max-width: 700px)" srcset="assets/expertise-mobile.svg">
-  <img src="assets/expertise.svg" width="100%" alt="AI systems for education, railway operations analytics, digital behavior, and natural language processing. I study classroom chatbots, train delays, gaming habits and Korean-language news.">
-</picture>
+<a href="https://www.leesunhyoung.com/portfolio/#research">
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/expertise-mobile.svg">
+    <img src="assets/expertise.svg" width="100%" alt="Data Analytics — identify problems in data. AI Modeling — design and evaluate models. AI Transformation — study how organizations use AI and measure its impact.">
+  </picture>
+</a>
 
 ## Featured projects
 
@@ -94,7 +96,7 @@ I also study [railway disruptions](https://www.leesunhyoung.com/publications/) a
 [All publications ↗](https://www.leesunhyoung.com/publications/) · [Projects ↗](https://www.leesunhyoung.com/projects/) · [More writing ↗](https://www.leesunhyoung.com/posts/)
 
 <details>
-<summary><b>All awards &amp; honors (11)</b></summary>
+<summary><b>Awards &amp; honors · 2023–2026</b></summary>
 
 **2026**
 

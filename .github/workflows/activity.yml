@@ -1,4 +1,4 @@
-name: Refresh GitHub activity
+name: Refresh profile statistics
 on:
   schedule:
     - cron: '17 0 * * *'
@@ -18,18 +18,30 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Check the calendar logic
+      - name: Test both data sources
+        id: tests
         run: python3 -B -m unittest discover -s scripts
       - name: Generate graphics from the public calendar
+        id: calendar
         run: python3 -B scripts/activity.py
-      - name: Publish only changed activity graphics
+      - name: Sync research and writing from the public portfolio
+        id: portfolio
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: python3 -B scripts/portfolio.py
+      - name: Publish updates from successful sources
+        if: ${{ !cancelled() && (steps.calendar.outcome == 'success' || steps.portfolio.outcome == 'success') }}
         run: |
-          git add -- assets/snake.svg assets/activity.svg
+          if [ "${{ steps.calendar.outcome }}" = success ]; then
+            git add -- assets/snake.svg assets/activity.svg
+          fi
+          if [ "${{ steps.portfolio.outcome }}" = success ]; then
+            git add -- assets/research.svg assets/research-mobile.svg README.md
+          fi
           if git diff --cached --quiet; then
-            echo "Calendar unchanged."
+            echo "Profile statistics unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update profile activity graphics"
+          git commit -m "Refresh profile statistics"
           git push origin HEAD:main

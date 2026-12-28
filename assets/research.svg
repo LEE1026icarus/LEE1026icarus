@@ -23,23 +23,23 @@
     <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#5144b9"/><stop offset="1" stop-color="#00738d"/></linearGradient>
   </defs>
   <rect x="1" y="1" width="958" height="170" rx="18" class="panel"/>
-    <text x="96" y="81" font-size="44" font-weight="700" class="n" text-anchor="middle">8</text>
+    <text x="96" y="81" font-size="44" font-weight="700" class="n" data-metric="publications" text-anchor="middle">8</text>
     <text x="96" y="112" font-size="16" font-weight="700" class="" text-anchor="middle">Publications</text>
     <text x="96" y="135" font-size="14" font-weight="400" class="copy" text-anchor="middle">incl. Technovation</text>
   <path class="rule" d="M192 42V135"/>
-    <text x="288" y="81" font-size="44" font-weight="700" class="n" text-anchor="middle">11</text>
+    <text x="288" y="81" font-size="44" font-weight="700" class="n" data-metric="awards" text-anchor="middle">11</text>
     <text x="288" y="112" font-size="16" font-weight="700" class="" text-anchor="middle">Honors &amp; awards</text>
     <text x="288" y="135" font-size="14" font-weight="400" class="copy" text-anchor="middle">Papers &amp; contests</text>
   <path class="rule" d="M384 42V135"/>
-    <text x="480" y="81" font-size="44" font-weight="700" class="n" text-anchor="middle">16</text>
+    <text x="480" y="81" font-size="44" font-weight="700" class="n" data-metric="projects" text-anchor="middle">16</text>
     <text x="480" y="112" font-size="16" font-weight="700" class="" text-anchor="middle">Projects</text>
     <text x="480" y="135" font-size="14" font-weight="400" class="copy" text-anchor="middle">Research &amp; industry</text>
   <path class="rule" d="M576 42V135"/>
-    <text x="672" y="81" font-size="44" font-weight="700" class="n" text-anchor="middle">1</text>
+    <text x="672" y="81" font-size="44" font-weight="700" class="n" data-metric="patents" text-anchor="middle">1</text>
     <text x="672" y="112" font-size="16" font-weight="700" class="" text-anchor="middle">Patent filing</text>
     <text x="672" y="135" font-size="14" font-weight="400" class="copy" text-anchor="middle">AI replies to reviews</text>
   <path class="rule" d="M768 42V135"/>
-    <text x="864" y="81" font-size="44" font-weight="700" class="n" text-anchor="middle">16</text>
+    <text x="864" y="81" font-size="44" font-weight="700" class="n" data-metric="posts" text-anchor="middle">16</text>
     <text x="864" y="112" font-size="16" font-weight="700" class="" text-anchor="middle">Posts</text>
     <text x="864" y="135" font-size="14" font-weight="400" class="copy" text-anchor="middle">Data &amp; visualization</text>
 </svg>
