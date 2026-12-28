@@ -27,13 +27,15 @@
   </picture>
 </p>
 
-## About me
+## About Me
 
-I'm **Sun-Hyoung Lee**, a Business Analytics researcher at **Dongguk University** and the lead of **Yoonity Lab**.
+Hi, I'm Sun-Hyoung Lee, a Business Analytics researcher at Dongguk University and the lead of Yoonity Lab.
 
-Can a small language model answer students’ questions on a limited computing budget? My coauthors and I built **EduHRDBot** to find out and tested it in class.
+**Icarus fell, but he *flew*.**
 
-I also study [railway disruptions](https://www.leesunhyoung.com/publications/) and manage a [rail network optimization project](https://www.leesunhyoung.com/projects/project-2026-9c88f1377e/).
+Inspired by Icarus, I am a researcher driven to explore possibilities beyond limits.
+
+I use data to uncover the essence of complex problems and explore how AI can solve them to create meaningful value.
 
 <details>
 <summary><b>Education &amp; experience</b></summary>
@@ -149,7 +151,3 @@ I also study [railway disruptions](https://www.leesunhyoung.com/publications/) a
 ## GitHub activity
 
 <img src="assets/activity.svg" width="100%" alt="Contributions, active days and longest streak over the period shown in my GitHub contribution calendar">
-
----
-
-<p align="center"><i>Icarus fell, but he flew.</i></p>
