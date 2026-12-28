@@ -12,13 +12,12 @@ Hi, I'm Sun Hyoung Lee. I explore real-world problems through data, AI, and comp
 
 | Area | Tools |
 | :--- | :--- |
-| Languages & Environment | Python, TypeScript, JavaScript, macOS, VS Code, Jupyter |
-| Data Science & Statistics | NumPy, Pandas, scikit-learn, statsmodels, Anaconda |
-| Ai & Llm Engineering | LangChain, OpenAI, Ollama, Hugging Face, ChromaDB, FAISS |
-| Web & Applications | Astro, Next.js, React, Tailwind CSS, Streamlit, FastAPI |
-| Infrastructure & Testing | Supabase, PostgreSQL, Vercel, GitHub Actions, Playwright, Nginx |
+| Languages & Environment | Python, TypeScript, JavaScript|
+| Data Science & Statistics | NumPy, Pandas, scikit-learn, |
+| Ai & Llm Engineering | Hugging Face, ChromaDB, FAISS |
+| Web & Applications | Astro, Next.js, React, Tailwind CSS, FastAPI |
+| Infrastructure & Testing | Supabase, PostgreSQL, Nginx |
 | Collaboration | Git, GitHub, Notion, Figma, Slack, Google Workspace |
-| Optimization & quantum | CP-SAT, MIS, QUBO, Pasqal QPU |
 
 </details>
 
