@@ -27,11 +27,11 @@
     <text x="96" y="40" font-size="18" font-weight="700" class="" text-anchor="start">Publications</text>
     <text x="440" y="40" font-size="16" font-weight="400" class="copy" text-anchor="end">incl. Technovation</text>
   <path class="rule" d="M20 68H448"/>
-    <text x="51" y="114" font-size="33" font-weight="700" class="n" data-metric="awards" text-anchor="middle">11</text>
+    <text x="51" y="114" font-size="33" font-weight="700" class="n" data-metric="awards" text-anchor="middle">12</text>
     <text x="96" y="108" font-size="18" font-weight="700" class="" text-anchor="start">Honors &amp; awards</text>
     <text x="440" y="108" font-size="16" font-weight="400" class="copy" text-anchor="end">Papers &amp; contests</text>
   <path class="rule" d="M20 136H448"/>
-    <text x="51" y="182" font-size="33" font-weight="700" class="n" data-metric="projects" text-anchor="middle">16</text>
+    <text x="51" y="182" font-size="33" font-weight="700" class="n" data-metric="projects" text-anchor="middle">19</text>
     <text x="96" y="176" font-size="18" font-weight="700" class="" text-anchor="start">Projects</text>
     <text x="440" y="176" font-size="16" font-weight="400" class="copy" text-anchor="end">Research &amp; industry</text>
   <path class="rule" d="M20 204H448"/>

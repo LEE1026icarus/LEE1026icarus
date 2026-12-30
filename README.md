@@ -80,7 +80,7 @@ I use data to uncover the essence of complex problems and explore how AI can sol
 <a href="https://www.leesunhyoung.com/portfolio/">
   <picture>
     <source media="(max-width: 700px)" srcset="assets/research-mobile.svg">
-    <img src="assets/research.svg" width="100%" alt="8 publications, 11 honors and awards, 16 projects, 1 patent filing and 16 posts">
+    <img src="assets/research.svg" width="100%" alt="8 publications, 12 honors and awards, 19 projects, 1 patent filing and 16 posts">
   </picture>
 </a>
 </p>
@@ -109,12 +109,13 @@ I use data to uncover the essence of complex problems and explore how AI can sol
 </details>
 
 <details>
-<summary><b>Awards &amp; honors (11)</b></summary>
+<summary><b>Awards &amp; honors (12)</b></summary>
 
 **2026**
 
 <ul>
   <li><strong>영림원소프트랩 우수 논문상</strong><br><sub>한국IT서비스학회 · 2026.11.25</sub></li>
+  <li><strong>우수 논문상</strong><br><sub>정보통신정책연구원 · 2026.10.30</sub></li>
 </ul>
 
 **2025**
